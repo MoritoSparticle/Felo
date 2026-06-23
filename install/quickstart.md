@@ -4,8 +4,7 @@
 
 **1. Felo字幕の公式サイトにアクセスします。**
 
-* 国内アクセス：<https://subtitles.felo.cc/>
-* 海外アクセス：<https://subtitles.felo.me/>
+* 国内アクセス：[https://subtitles.felo.me/](https://subtitles.felo.me/)
 
 {% hint style="info" %}
 ウェブサイトの表示言語が希望の言語と異なる場合は、ページ右下の言語切り替えから言語を選択してください。
